@@ -27,5 +27,9 @@ The committed `data/processed` files are the analysis outputs used in the report
 ## Decision snapshot
 Night unit economics are negative under the supplied cost sheet. Free delivery increases observed order frequency, but decreases contribution per assigned customer. See `reports/cfo_memo.pdf` for the CFO recommendation and limitations.
 
-## GitHub publication
-Create a new public repository after the brief unlocks, then upload this folder. Do not publish any private credentials or account tokens.
+## Project Links
+
+- GitHub Repository: https://github.com/venky7234/zippto-night-owl
+- Analysis Report: reports/analysis_report.pdf
+- CFO Memo: reports/cfo_memo.pdf
+- Dashboard: Add your deployed Streamlit URL here
