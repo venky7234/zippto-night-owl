@@ -1,0 +1,37 @@
+{
+  "raw_order_rows": 340249,
+  "unique_order_ids": 336547,
+  "duplicate_extra_rows": 3702,
+  "duplicate_id_groups": 3702,
+  "test_orders": 917,
+  "cleaned_non_test_orders": 335647,
+  "utc_timestamps": 102224,
+  "naive_timestamps": 238025,
+  "night_delivered_orders": 8769,
+  "night_contribution_total": -1688591.8249192832,
+  "night_contribution_per_delivered_order": -192.56378434476943,
+  "night_net_revenue": 934192.8376,
+  "night_rider_cost": 508602.0,
+  "night_packaging_cost": 61383.0,
+  "night_store_cost": 2052799.6625192831,
+  "experiment_treatment_customers": 21098,
+  "experiment_control_customers": 20902,
+  "frequency_diff": 0.04418947028497189,
+  "frequency_ci95": [
+    0.017681947391611042,
+    0.07069699317833274
+  ],
+  "frequency_p": 0.0010860440412434824,
+  "cm_per_customer_diff": -7.694435763499591,
+  "cm_ci95": [
+    -11.311913179911356,
+    -4.076958347087826
+  ],
+  "cm_p": 3.065610990643468e-05,
+  "conversion_proxy_treatment": 0.6234240212342402,
+  "conversion_proxy_control": 0.6215673141326189,
+  "aov_treatment": 559.298225733464,
+  "aov_control": 556.7737028562411,
+  "night_user_day_orders_mean": 9.132381456019743,
+  "other_user_day_orders_mean": 7.4026041516297605
+}

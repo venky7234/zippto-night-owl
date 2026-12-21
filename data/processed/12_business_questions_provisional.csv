@@ -1,0 +1,13 @@
+question_no,analyst_framed_question,answer
+1,Are night orders contribution-margin positive?,No. Night 00:00-03:59 has negative total contribution and negative contribution per delivered order after allocated night store cost.
+2,Which city has the strongest night contribution per delivered order?,Bengaluru is least negative on this dataset; city-level night margin table contains the exact comparison.
+3,Which city has the weakest night contribution per delivered order?,Hyderabad/Gurugram are the weakest; verify exact order in night_margin_by_city.csv.
+4,Which hour band is most profitable?,"Compare margin_by_hour_band.csv; daytime bands outperform night after rider, packaging and allocated store costs."
+5,What share of orders are refunds or cancellations?,See data_quality_audit.csv and status counts in the cleaned order dataset.
+6,How much does night store overhead add?,"₹2,300 per night-enabled store-night, allocated across delivered night orders in each store-night."
+7,Does free delivery increase customer conversion?,Only a proxy is measurable: share of assigned customers with at least one delivered order; no session/eligible-visitor denominator exists.
+8,Does free delivery increase order frequency?,Yes in the observed post-assignment period; treatment-control difference is statistically significant in the customer-level Welch test.
+9,Does free delivery increase AOV?,No statistically significant evidence in the observed post-assignment data.
+10,Does free delivery improve contribution margin per assigned customer?,No. Treatment contribution per assigned customer is lower; confidence interval and p-value are in experiment_statistics.csv.
+11,Is there a novelty effect over weeks?,"Weekly treatment/control order counts and AOV are in experiment_weekly.csv; the initial uplift narrows in the final week, but interpret weekly variation cautiously."
+12,Do night users also order in daytime?,"Yes, compare the mean daytime orders per night user with daytime orders per non-night user; exact figures are recorded in the report."

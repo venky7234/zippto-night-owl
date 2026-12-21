@@ -1,0 +1,10 @@
+Issue,Before,After / retained,Treatment
+Input order rows,340249,340249,No change
+Exact duplicate rows,1133,0,Deduplicated by order_id; see logical duplicate handling
+Duplicate order_id extra rows,3702,0,One canonical record retained per order_id
+Test orders,917,0,Excluded using is_test = true
+Refund rows,10128,10128,Retained as negative GMV revenue adjustments; no fulfilment costs
+Negative GMV rows,10128,10128,"Retained; these are refund adjustments, not invalid sales"
+UTC-suffixed timestamps,102224,102224,Converted UTC to IST (+05:30)
+Naive timestamps,238025,238025,Interpreted as IST per mixed-format convention and duplicate-pair validation
+City spellings,13,4,"Mapped aliases to Bengaluru, Mumbai, Gurugram, Hyderabad"

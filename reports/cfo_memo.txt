@@ -1,0 +1,20 @@
+ZIPPT0 NIGHT OWL — CFO DECISION MEMO
+Decision: Do not scale blanket free delivery or 00:00–04:00 operations yet. Keep the night service as a tightly capped, city/store-level pilot while redesigning economics.
+
+Evidence
+1. Night unit economics are negative: 8,769 delivered night orders generated ₹934,193 net revenue, against ₹508,602 rider cost, ₹61,383 packaging and ₹2,052,800 allocated night-store cost. Contribution was ₹-1,688,592 total, or ₹-193 per delivered order.
+2. Free delivery increased observed order frequency by 0.044 orders per assigned customer (95% CI 0.018 to 0.071; p=0.001086), but did not translate into better contribution: treatment-minus-control contribution was ₹-7.69 per assigned customer (95% CI ₹-11.31 to ₹-4.08; p=3.066e-05).
+3. The observed conversion proxy was 62.3% treatment vs 62.2% control (difference 0.19%; p=0.695); this is not true funnel conversion because session/eligible-visitor exposures were not supplied. AOV was ₹559.30 vs ₹556.77; customer-level AOV effect is not statistically significant (p=0.150).
+
+Action
+- Pause blanket night expansion and free-delivery subsidy.
+- Retain only stores/cities where contribution is closest to break-even; run controlled experiments on narrower time windows and minimum basket thresholds.
+- Instrument impressions/sessions and treatment exposure, then pre-register conversion, frequency and contribution as primary outcomes.
+- Review rider supply, order batching, store opening schedule and night fixed-cost allocation before a new scale decision.
+
+Risks and caveats
+- The supplied tables do not include the 12 original business-question prompts or items-level data; the 12-question table in this project is explicitly provisional and analyst-framed.
+- Conversion is proxied using assigned customers with at least one delivered order; there is no session/visitor denominator.
+- Assignment is customer-level and nearly balanced by group/city, but exposure compliance and spillover are not observable.
+- The cost model allocates ₹2,300 per night-enabled store-night across that store-night's delivered night orders. If accounting policy differs, night contribution changes materially.
+- Timestamp cleaning interprets naive timestamps as IST and Z-suffixed timestamps as UTC; mirrored duplicate pairs support this convention.
